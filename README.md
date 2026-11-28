@@ -14,27 +14,27 @@ I turn raw data into clear decisions, interactive dashboards, and practical AI s
 
 ## Featured Projects
 
-### AI & Data Science
+| Project | The analytical challenge | Approach & tools |
+|---|---|---|
+| 📊 [Sales Optima BI Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/Sales-Optima-BI) | Understand sales performance across products, customers, targets, returns, and shipping. | Power BI · DAX · Excel · Python/Pandas |
+| 🚢 [ORCA Supply Chain Delay Intelligence](https://github.com/Osama0Mohamed0Data0Analysis/ORCA-Supply-Chain-Delay-Intelligence) | Turn shipment-delay risk into interpretable forecasts and operational decisions. | Python · CatBoost · LightGBM · SHAP · FastAPI · Streamlit |
+| 🏋️ [Body Performance Analytics](https://github.com/Osama0Mohamed0Data0Analysis/Body-Performance-Analytics) | Analyze physical-performance data with classification and regression. | Python · Pandas · Scikit-learn · Streamlit |
+| 🧬 [Biometric Performance AI](https://github.com/Osama0Mohamed0Data0Analysis/biometric-performance-ai-classification-regression) | Explore performance outcomes using predictive modeling. | Python · Scikit-learn · Machine Learning |
+| 🎓 [Student Academic Performance](https://github.com/Osama0Mohamed0Data0Analysis/student-academic-performance-data-mining) | Explore attendance, scores, and patterns in academic outcomes. | Python · Pandas · Seaborn · EDA |
+| 📈 [Sales Performance Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-sales-performance-dashboard.) | Reveal sales, profit, geographic, and shipping trends. | Excel · Pivot Tables · Charts · Slicers |
+| 👥 [HR Employees Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-hr-employees-dashboard) | Examine workforce, compensation, and hiring trends. | Excel · Dashboard Design · Data Analysis |
+| ⚛️ [QuantumPilot AI](https://github.com/Osama0Mohamed0Data0Analysis/QuantumPilot-AI) | Explore intelligent orchestration and cost-aware execution for quantum workloads. | Python · Qiskit · FastAPI · PyTorch · Next.js |
 
-- [AI Resume Assistant](https://github.com/Osama0Mohamed0Data0Analysis/AI_Resume_Assistant) - RAG-based resume querying application
-- [ORCA Supply Chain Delay Intelligence](https://github.com/Osama0Mohamed0Data0Analysis/ORCA-Supply-Chain-Delay-Intelligence) - Predictive supply chain delay management
-- [ORCA](https://github.com/Osama0Mohamed0Data0Analysis/ORCA) - Supply chain delay management landing page
-- [QuantumPilot-AI](https://github.com/Osama0Mohamed0Data0Analysis/QuantumPilot-AI) - Applied artificial intelligence project
-- [Biometric Performance AI Classification and Regression](https://github.com/Osama0Mohamed0Data0Analysis/biometric-performance-ai-classification-regression) - Classification and regression workflows
-- [Student Academic Performance Data Mining](https://github.com/Osama0Mohamed0Data0Analysis/student-academic-performance-data-mining) - Academic performance analysis and data mining
-- [Body Performance Analytics](https://github.com/Osama0Mohamed0Data0Analysis/Body-Performance-Analytics) - Data analysis and machine-learning workflows
+<details>
+<summary><b>More projects</b></summary>
 
-### Business Intelligence & Dashboards
+- 🤖 [AI Resume Assistant](https://github.com/Osama0Mohamed0Data0Analysis/AI_Resume_Assistant) - RAG-based resume querying application
+- 🚢 [ORCA](https://github.com/Osama0Mohamed0Data0Analysis/ORCA) - Predictive supply chain delay management landing page
+- 🏛️ [Dean's Office System](https://github.com/Osama0Mohamed0Data0Analysis/deans-office-system) - Office correspondence management interface
+- 🗓️ [Timetable Frontend](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend) - Timetable web frontend
+- 🗓️ [Timetable Frontend 1](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend1) - Alternative timetable frontend implementation
 
-- [Sales Optima BI](https://github.com/Osama0Mohamed0Data0Analysis/Sales-Optima-BI) - Sales performance and business intelligence
-- [Excel Sales Performance Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-sales-performance-dashboard.) - Interactive Excel sales dashboard
-- [Excel HR Employees Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-hr-employees-dashboard) - Human resources reporting dashboard
-
-### Web Applications
-
-- [Dean's Office System](https://github.com/Osama0Mohamed0Data0Analysis/deans-office-system) - Office correspondence management interface
-- [Timetable Frontend](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend) - Timetable web frontend
-- [Timetable Frontend 1](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend1) - Alternative timetable frontend implementation
+</details>
 
 ## Technical Toolkit
 
