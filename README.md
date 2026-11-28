@@ -14,12 +14,27 @@ I turn raw data into clear decisions, interactive dashboards, and practical AI s
 
 ## Featured Projects
 
-| Project | Area | What It Demonstrates |
-|---|---|---|
-| [ORCA Supply Chain Delay Intelligence](https://github.com/Osama0Mohamed0Data0Analysis/ORCA-Supply-Chain-Delay-Intelligence) | AI & Supply Chain | Predictive delay intelligence for operational decision-making |
-| [QuantumPilot-AI](https://github.com/Osama0Mohamed0Data0Analysis/QuantumPilot-AI) | Artificial Intelligence | Applied AI concepts and end-to-end project implementation |
-| [Sales-Optima-BI](https://github.com/Osama0Mohamed0Data0Analysis/Sales-Optima-BI) | Business Intelligence | Sales performance analysis and BI reporting |
-| [Body Performance Analytics](https://github.com/Osama0Mohamed0Data0Analysis/Body-Performance-Analytics) | Data Science | Data preparation, analysis, and machine-learning workflows |
+### AI & Data Science
+
+- [AI Resume Assistant](https://github.com/Osama0Mohamed0Data0Analysis/AI_Resume_Assistant) - RAG-based resume querying application
+- [ORCA Supply Chain Delay Intelligence](https://github.com/Osama0Mohamed0Data0Analysis/ORCA-Supply-Chain-Delay-Intelligence) - Predictive supply chain delay management
+- [ORCA](https://github.com/Osama0Mohamed0Data0Analysis/ORCA) - Supply chain delay management landing page
+- [QuantumPilot-AI](https://github.com/Osama0Mohamed0Data0Analysis/QuantumPilot-AI) - Applied artificial intelligence project
+- [Biometric Performance AI Classification and Regression](https://github.com/Osama0Mohamed0Data0Analysis/biometric-performance-ai-classification-regression) - Classification and regression workflows
+- [Student Academic Performance Data Mining](https://github.com/Osama0Mohamed0Data0Analysis/student-academic-performance-data-mining) - Academic performance analysis and data mining
+- [Body Performance Analytics](https://github.com/Osama0Mohamed0Data0Analysis/Body-Performance-Analytics) - Data analysis and machine-learning workflows
+
+### Business Intelligence & Dashboards
+
+- [Sales Optima BI](https://github.com/Osama0Mohamed0Data0Analysis/Sales-Optima-BI) - Sales performance and business intelligence
+- [Excel Sales Performance Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-sales-performance-dashboard.) - Interactive Excel sales dashboard
+- [Excel HR Employees Dashboard](https://github.com/Osama0Mohamed0Data0Analysis/excel-hr-employees-dashboard) - Human resources reporting dashboard
+
+### Web Applications
+
+- [Dean's Office System](https://github.com/Osama0Mohamed0Data0Analysis/deans-office-system) - Office correspondence management interface
+- [Timetable Frontend](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend) - Timetable web frontend
+- [Timetable Frontend 1](https://github.com/Osama0Mohamed0Data0Analysis/timetable-frontend1) - Alternative timetable frontend implementation
 
 ## Technical Toolkit
 
